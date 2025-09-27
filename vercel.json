@@ -1,0 +1,31 @@
+{
+  "cleanUrls": true,
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/NtRT/:path*",
+      "destination": "/not-the-real-thing/:path*"
+    },
+    {
+      "source": "/NtRT/",
+      "destination": "/not-the-real-thing/"
+    },
+    {
+      "source": "/NtRT",
+      "destination": "/not-the-real-thing"
+    },
+    {
+      "source": "/ntrt/:path*",
+      "destination": "/not-the-real-thing/:path*"
+    },
+    {
+      "source": "/ntrt/",
+      "destination": "/not-the-real-thing/"
+    },
+    {
+      "source": "/ntrt",
+      "destination": "/not-the-real-thing"
+    }
+  ]
+}

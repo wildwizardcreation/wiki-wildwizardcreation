@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "build": "find . -name '*.html' -printf '/%P\\n' | sed -e 's|/index.html$|/|' -e 's|\\.html$||' | awk 'NF' | awk 'BEGIN{printf \"[\"} {if(NR>1) printf \",\"; printf \"\\\"%s\\\"\", $0} END{print \"]\"}' > routes.json"
+  }
+}
